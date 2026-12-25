@@ -16,9 +16,9 @@ The loader only creates notebooks that are missing. It never overwrites or delet
 To replace a notebook, load it under a new name.
 
 ## Status
-The files are on GitHub and the Fabric notebook is created.
-The first run stopped with HTTP 430 (Spark capacity full), so the loader is NOT yet tested.
-The test passes when `Loader_test` appears in the created list.
+Tested on 25 Dec 2026: the run succeeded in under 3 minutes (19 already there, 6 created,
+including `Loader_test`). If a run stops with HTTP 430 (Spark capacity full), wait until
+other Spark sessions end and run it again.
 
 ## Rules
 - The repository is public: fake data only, no keys, no client or company material.
